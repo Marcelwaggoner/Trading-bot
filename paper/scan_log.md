@@ -82,3 +82,11 @@
 - Orders sent for approval: none
 - Buying power: $0.00 · account value $50.41
 
+## Breakout scan 2026-11-30
+
+- Market filter (SPY > 200-day): ON again (SPY 732.92 vs 200d 731.27)
+- Held: JNJ 0.087719 sh @ $285.00 (close 270.96, exit line 264.85); DIS 0.2048 sh @ $122.07 (close 128.59, exit line 110.94) — no exit signals
+- Breakout candidates: none (both slots full anyway)
+- Orders sent for approval: none
+- Buying power: $0.12 · account value $50.28
+
