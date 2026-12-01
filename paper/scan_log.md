@@ -90,3 +90,11 @@
 - Orders sent for approval: none
 - Buying power: $0.12 · account value $50.28
 
+## Breakout scan 2026-12-01
+
+- Market filter (SPY > 200-day): ON (SPY 739.05 vs 200d 731.58)
+- User manually sold both positions at ~12:23 ET: JNJ @ $268.97 (−$1.40), DIS @ $131.32 (+$1.89). Account now $50.60 cash.
+- Breakout candidates: DIS (close $130.98, 100-day high, volume 1.69x, stop $117.88)
+- Orders sent for approval: none — held off because DIS was sold manually today; asked user whether to re-enter / keep the scan running
+- Buying power: $50.60
+
