@@ -98,3 +98,11 @@
 - Orders sent for approval: none — held off because DIS was sold manually today; asked user whether to re-enter / keep the scan running
 - Buying power: $50.60
 
+## Breakout scan 2026-12-02
+
+- Market filter (SPY > 200-day): ON (SPY 738.86 vs 200d 731.88)
+- Held: none (user exited manually 2026-12-01)
+- Breakout candidates: none
+- Orders sent for approval: none
+- Buying power: $50.60
+
