@@ -106,3 +106,10 @@
 - Orders sent for approval: none
 - Buying power: $50.60
 
+## Breakout scan 2026-12-03
+
+- Market filter (SPY > 200-day): ON
+- Account value $0.00 (cash moved out of the MCP account); no positions, no pending orders
+- Breakout candidates: IBM (close $274.67, 100-day high, volume 2.69x, stop $247.20)
+- Orders sent for approval: none — $0 buying power (and awaiting user's go/stop decision)
+
