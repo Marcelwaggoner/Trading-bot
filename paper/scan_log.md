@@ -113,3 +113,10 @@
 - Breakout candidates: IBM (close $274.67, 100-day high, volume 2.69x, stop $247.20)
 - Orders sent for approval: none — $0 buying power (and awaiting user's go/stop decision)
 
+## Breakout scan 2026-12-04
+
+- Market filter (SPY > 200-day): OFF
+- Account value $0.00; no positions, no pending approvals
+- Breakout candidates: none
+- Orders sent for approval: none
+
