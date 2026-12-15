@@ -162,3 +162,10 @@
 - Breakout candidates: none
 - Orders sent for approval: none
 
+## Breakout scan 2026-12-15
+
+- Market filter (SPY > 200-day): OFF
+- Account value $0.00; no positions, no pending approvals
+- Breakout candidates: none
+- Orders sent for approval: none
+
