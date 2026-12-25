@@ -218,3 +218,7 @@
 - Breakout candidates: none
 - Orders sent for approval: none
 
+## Breakout scan 2026-12-25
+
+- US market closed (Christmas); latest data still 2026-12-24. No signals, no orders. Account $0.00.
+
